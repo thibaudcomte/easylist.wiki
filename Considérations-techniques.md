@@ -1,5 +1,3 @@
-# Considérations techniques
-
 Le projet ne possédant pas de resources financières pour l'instant, nous devons faire à l'économie.
 Pour cette raison, il a été convenu de ne pas déployer de code coté serveur, ni de base de données.
 Tous les traitements se feront au niveau du client. Un serveur basique sera mis en place pour servir les pages html, styles css, images et scripts javascript. Ainsi nous n'aurons virtuellement aucun frais d'infrastructure.
