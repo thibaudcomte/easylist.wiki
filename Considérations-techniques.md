@@ -4,7 +4,7 @@ Tous les traitements se feront au niveau du client. Un serveur basique sera mis 
 
 ## Choix des Frameworks
 
-Le travail se fera en parallèle: _backend_ et _frontend_. Chacune s'exécutera cote client.
+Le travail se fera en parallèle: _backend_ et _frontend_. Chacun s'exécutera cote client.
 
 La technologie retenue pour la partie _backend_ : [TypeScript](http://www.typescriptlang.org/index.html).
 La technologie retenue pour la partie _frontend_: [VueJS](https://vuejs.org/) ou [React](https://facebook.github.io/react/).
