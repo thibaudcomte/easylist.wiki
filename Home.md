@@ -26,7 +26,7 @@ L'utilisateur de l'application navigue un catalogue de recettes par mot-clé ou 
 
 Éventuellement les recettes pourront provenir d'une base déjà existante telle WeCook. A définir.
 
-> Prototype : Dans un premier temps, nous ne fournirons que quelques recettes définies localement, e.g. dans un fichier Json.
+> Prototype : Dans un premier temps, nous ne fournirons que quelques recettes définies localement, e.g. dans un fichier JSON. Il n'y aura pas de recherche possible. Les recettes seront affichées dans une simple liste défilante.
 
 ## Étape 3 : Comparaison des prix
 
