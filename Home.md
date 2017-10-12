@@ -2,7 +2,7 @@
 
 __Avertissement__: Le contenu de ce wiki est sujet à changements fréquents.
 
-Le but de ce projet est de créer une application web permettant a ses utilisateurs de naviguer une collection de recettes de cuisine, de choisir une ou des recette(s), comparer le prix des ingredients auprès de distributeurs/marchands en ligne de type "drive" et finalement exporter les ingredients necessaires a leur confection dans le panier du distributeur retenu.
+Le but de ce projet est de créer une application mobile permettant a ses utilisateurs de naviguer une collection de recettes de cuisine, de choisir une ou des recette(s), comparer le prix des ingredients auprès de distributeurs/marchands en ligne de type "drive" et finalement exporter les ingredients necessaires a leur confection dans le panier du distributeur retenu.
 
 Les grandes lignes du fonctionnement sont présentées ci-dessous.
 
